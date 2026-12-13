@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Galería Fotográfica Interactiva</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body onload="setTabFocus()">
+  <header>
+    <h1>Galería de Fotos Accesible</h1>
+    <p>Pasa el ratón o usa la tecla <strong>Tab</strong> para enfocar una imagen.</p>
+  </header>
+
+  <main>
+    <div id="image" aria-live="polite">
+      Pasa el ratón sobre una imagen o enfócala con el teclado para verla aquí.
+    </div>
+
+    <section class="gallery" aria-label="Miniaturas de la galería">
+      <figure>
+        <img
+          src="https://images.unsplash.com/photo-1506744038136-46273834b3fb?auto=format&fit=crop&w=600&q=80"
+          alt="Valle con río y montañas al atardecer"
+          onmouseover="upDate(this)"
+          onmouseleave="unDo()"
+          onfocus="upDate(this)"
+          onblur="unDo()"
+        >
+        <figcaption>Valle al atardecer</figcaption>
+      </figure>
+
+      <figure>
+        <img
+          src="https://images.unsplash.com/photo-1469474968028-56623f02e42e?auto=format&fit=crop&w=600&q=80"
+          alt="Mirador en lo alto de una montaña rodeada de pinos y neblina"
+          onmouseover="upDate(this)"
+          onmouseleave="unDo()"
+          onfocus="upDate(this)"
+          onblur="unDo()"
+        >
+        <figcaption>Mirador entre montañas</figcaption>
+      </figure>
+
+      <figure>
+        <img
+          src="https://images.unsplash.com/photo-1501785888041-af3ef285b470?auto=format&fit=crop&w=600&q=80"
+          alt="Lago tranquilo rodeado de colinas verdes bajo un cielo despejado"
+          onmouseover="upDate(this)"
+          onmouseleave="unDo()"
+          onfocus="upDate(this)"
+          onblur="unDo()"
+        >
+        <figcaption>Lago sereno</figcaption>
+      </figure>
+
+      <figure>
+        <img
+          src="https://images.unsplash.com/photo-1441974231531-c6227db76b6e?auto=format&fit=crop&w=600&q=80"
+          alt="Sendero rodeado de árboles altos con luz solar filtrándose"
+          onmouseover="upDate(this)"
+          onmouseleave="unDo()"
+          onfocus="upDate(this)"
+          onblur="unDo()"
+        >
+        <figcaption>Bosque iluminado</figcaption>
+      </figure>
+
+      <figure>
+        <img
+          src="https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?auto=format&fit=crop&w=600&q=80"
+          alt="Colinas cubiertas de niebla matinal en un paisaje natural"
+          onmouseover="upDate(this)"
+          onmouseleave="unDo()"
+          onfocus="upDate(this)"
+          onblur="unDo()"
+        >
+        <figcaption>Niebla en las colinas</figcaption>
+      </figure>
+
+      <figure>
+        <img
+          src="https://images.unsplash.com/photo-1518837695005-2083093ee35b?auto=format&fit=crop&w=600&q=80"
+          alt="Olas suaves en el mar al caer la tarde"
+          onmouseover="upDate(this)"
+          onmouseleave="unDo()"
+          onfocus="upDate(this)"
+          onblur="unDo()"
+        >
+        <figcaption>Costa al caer la tarde</figcaption>
+      </figure>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
